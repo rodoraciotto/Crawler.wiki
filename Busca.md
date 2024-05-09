@@ -20,4 +20,5 @@
 <PRE>
 4. O Sistema não encontrou o tema ou a URL que o cliente deseja.
 5. O Sistema informa o cliente sobre não encontrar o tema ou a URL fornecida
+6. Fim do Caso de uso
 </PRE>
