@@ -1,1 +1,3 @@
-Welcome to the Crawler wiki!
+Casos de Uso do Crawler
+
+![](https://github.com/rodoraciotto/Crawler/blob/main/CasosdeUso/casosdeusos.png)
