@@ -11,9 +11,9 @@
 1. O Autor acessa o sistema
 2. O Autor insere as URLs que serão adicionadas no sistema.
 3. O Sistema verifica as URLs.
-4. O Sistema verifica se há URLs duplicadas comparando-as com as já armazenadas pelo sistema (DEDUP), URLs duplicadas não serão adicionadas novamente no sistema.
+4. O Sistema verifica se há URLs duplicadas comparando-as com as já armazenadas pelo sistema (DEDUP).
 5. O Sistema organiza as URLs por assunto.
-6. O Sistema armazena as URLs no banco de dados ou no cache.
+6. O Sistema armazena as URLs não duplicadas no banco de dados ou no cache.
 7. O Sistema informa do sucesso da adição das URLs inseridas.
 8. Fim do Caso de uso.
 </PRE>
