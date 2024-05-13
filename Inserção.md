@@ -4,7 +4,7 @@
 | Atores | Cliente |
 | Sumário |  Permite o cliente inserir URLs no Crawler |
 | Pré-Condições | Cliente ter acesso à plataforma |
-| Pós-Condições | Sistema coleta as URLs |
+| Pós-Condições | Sistema coleta as páginas das URLs inseridas |
 
 ## Fluxo Principal
 <PRE>
