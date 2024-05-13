@@ -4,7 +4,7 @@
 | Atores | Cliente |
 | Sumário |  Permite o cliente buscar assunto ou URL no Crawler |
 | Pré-Condições | Cliente ter acesso à plataforma |
-| Pós-Condições | Cliente recebe a URLs desejadas |
+| Pós-Condições | Cliente recebe a página da URL desejada |
 
 ## Fluxo Principal
 <PRE>
