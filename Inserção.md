@@ -11,14 +11,14 @@
 1. O Autor acessa o sistema
 2. O Autor insere as URLs que serão adicionadas no sistema.
 3. O Sistema valida as URLs.
-?. O sistema percorre as URLs, investigando todas suas ramificações.
-4. O Sistema verifica se há URLs duplicadas comparando-as com as já armazenadas pelo sistema (DEDUP).
-?. Após filtrar as URLs duplicadas.
-?. O Sistema analisará as informações de dentro das URLs.
-5. O Sistema organiza as URLs por assunto configurado previamente pelo Usuário.
-6. O Sistema armazena as URLs no banco de dados ou no cache.
-7. O Sistema informa do sucesso da adição das URLs inseridas.
-8. Fim do Caso de uso.
+4. O sistema percorre as URLs, investigando todas suas ramificações.
+5. O Sistema verifica se há URLs duplicadas comparando-as com as já armazenadas pelo sistema (DEDUP).
+6. Após filtrar as URLs duplicadas.
+7. O Sistema analisará as informações de dentro das URLs.
+8. O Sistema organiza as URLs por assunto configurado previamente pelo Usuário.
+9. O Sistema armazena as URLs no banco de dados ou no cache.
+10. O Sistema informa do sucesso da adição das URLs inseridas.
+11. Fim do Caso de uso.
 </PRE>
 
 ## Fluxo Alternativo 1 (URLs não acessáveis)
@@ -32,9 +32,9 @@
 <PRE>
 4. O Sistema encontra as URLs Duplicadas.
 5. O Sistema remove todas as URLs Duplicas.
-?. O Sistema analisará as informações de dentro das URLs.
-5. O Sistema organiza as URLs por assunto configurado previamente pelo Usuário.
-6. O Sistema armazena as URLs no banco de dados ou no cache.
-7. O Sistema informa do sucesso da adição das URLs inseridas.
-8. Fim do Caso de uso.
+6. O Sistema analisará as informações de dentro das URLs.
+7. O Sistema organiza as URLs por assunto configurado previamente pelo Usuário.
+8. O Sistema armazena as URLs no banco de dados ou no cache.
+9. O Sistema informa do sucesso da adição das URLs inseridas.
+10. Fim do Caso de uso.
 </PRE>
