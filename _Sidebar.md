@@ -6,3 +6,9 @@
  * [Especificação de Caso de Uso | Busca](https://github.com/rodoraciotto/Crawler/wiki/Busca)
  * [Especificação de Caso de Uso | Inserção](https://github.com/rodoraciotto/Crawler/wiki/Inser%C3%A7%C3%A3o)
  * [Especificação de Caso de Uso | Configuração](https://github.com/rodoraciotto/Crawler/wiki/Configurar)
+***
+ * [Diagrama de Sequência | Configuração](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Configura%C3%A7%C3%A3o)
+***
+ * [Diagrama de Estados | Cliente](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Estados-%E2%80%90-Cliente)
+***
+ * [Diagrama de Atividades | Configuração](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Atividades-%E2%80%90-Configura%C3%A7%C3%A3o)
