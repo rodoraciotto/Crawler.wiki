@@ -1,0 +1,1 @@
+![](https://github.com/rodoraciotto/Crawler/blob/main/Diagrama%20de%20Sequencia/Diagrama%20de%20Sequencia%20Configura%C3%A7%C3%A3o.png)
