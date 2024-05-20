@@ -8,8 +8,8 @@
 
 ## Fluxo Principal
 <PRE>
-1. O Autor acessa o sistema
-2. O Autor seleciona o assunto previamente configurado ou a URL que deseja no sistema.
+1. O Cliente acessa o sistema
+2. O Cliente seleciona o assunto previamente configurado ou a URL que deseja no sistema.
 3. O Sistema busca o assunto ou a URL fornecida no armazenamento.
 4. O Sistema mostra as páginas disponíveis para o Cliente.
 5. O Cliente acessa as páginas que deseja.
