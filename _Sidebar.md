@@ -14,3 +14,5 @@
  * [Diagrama de Estados | Cliente](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Estados-%E2%80%90-Cliente)
 ***
  * [Diagrama de Atividades | Configuração](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Atividades-%E2%80%90-Configura%C3%A7%C3%A3o)
+***
+ * [Diagrama de Componente e Implantação](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Componente-e-Implanta%C3%A7%C3%A3o)
