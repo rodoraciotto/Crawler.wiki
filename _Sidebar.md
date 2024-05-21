@@ -9,6 +9,7 @@
 ***
  * [Diagrama de Sequência | Configuração](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Configura%C3%A7%C3%A3o)
  * [Diagrama de Sequência | Busca](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Busca)
+ * [Diagrama de Sequência | Inserção](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Inser%C3%A7%C3%A3o)
 ***
  * [Diagrama de Estados | Cliente](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Estados-%E2%80%90-Cliente)
 ***
