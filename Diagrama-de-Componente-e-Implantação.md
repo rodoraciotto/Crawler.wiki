@@ -1,0 +1,1 @@
+![](https://github.com/rodoraciotto/Crawler/blob/main/Diagrama%20de%20Componente%20e%20Implanta%C3%A7%C3%A3o/CompImp.png)
