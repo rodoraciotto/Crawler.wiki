@@ -1,1 +1,1 @@
-![](https://github.com/rodoraciotto/Crawler/blob/main/Diagrama%20de%20Estados/EstArmazem.png)
+![](https://github.com/rodoraciotto/Crawler/blob/main/Diagrama%20de%20Estados/EstArmazenamento.png)
