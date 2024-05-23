@@ -19,5 +19,6 @@
  * [Diagrama de Atividades | Busca](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Atividade-%E2%80%90-Busca)
  * [Diagrama de Atividades | Configuração](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Atividades-%E2%80%90-Configura%C3%A7%C3%A3o)
  * [Diagrama de Atividades | Inserção](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Atividade-%E2%80%90-Inser%C3%A7%C3%A3o)
+ * [Diagrama de Atividades | WebPage](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Estados-%E2%80%90-WebPage)
 ***
  * [Diagrama de Componente e Implantação](https://github.com/rodoraciotto/Crawler/wiki/Diagrama-de-Componente-e-Implanta%C3%A7%C3%A3o)
